@@ -62,3 +62,7 @@ The app is signed ad hoc, so it is meant to run on the Mac that built it.
 | `Sources/PlugBar/Tapo.swift` | KLAP handshake, encrypted requests, network discovery |
 | `Sources/PlugBar/HTTP.swift` | Minimal HTTP client that can be pinned to Wi-Fi |
 | `Sources/PlugBar/Settings.swift` | Settings window, Keychain and preferences storage |
+
+## License
+
+[MIT](LICENSE)
